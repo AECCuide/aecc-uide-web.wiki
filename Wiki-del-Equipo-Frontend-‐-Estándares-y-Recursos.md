@@ -12,6 +12,10 @@ En esta sección se detallan **las tecnologías, guías y normativas oficiales**
 - **[Manual de Marca Web UIDE 2024](https://aeccuide.github.io/aecc-uide-web/)** (*pendinte*).  
 - **[Manual Logos Clubs UIDE 2024](https://drive.google.com/file/d/13DPd5yXisf3uuaIz_n5v7B9Q1fLJ8Gg6/view?usp=sharing)**.  
 
+## 💡 Funcionalidades
+* Ecommerce de productos.
+* Sección de eventos próximos.
+* Formulario de participación. [Docs](https://github.com/AECCuide/AECC_Frontend/wiki/FORMULARIO-DE-SOLICITUD-DE-PARTICIPACI%C3%93N-%236)
 
 
 *Actualizado el: 2025-06-8*  
