@@ -1,4 +1,3 @@
-# **Wiki del Equipo Frontend - Estándares y Recursos**  
 En esta sección se detallan **las tecnologías, guías y normativas oficiales** para el desarrollo frontend en la UIDE, asegurando el cumplimiento de los estándares institucionales:  
 
 ## 🛠️ Stack Tecnológico del Proyecto (Frontend)
